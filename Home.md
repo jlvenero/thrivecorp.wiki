@@ -14,7 +14,7 @@
 
 ![image](https://github.com/user-attachments/assets/a14c9722-73cb-4388-8839-2d2a21f5834e)
 
-Casos de uso 
+## Casos de uso
 
 ![image](https://github.com/user-attachments/assets/ae7fc203-43f8-4002-804c-cb6892211244)
 
