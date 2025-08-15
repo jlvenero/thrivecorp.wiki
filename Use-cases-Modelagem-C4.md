@@ -17,9 +17,11 @@
 
 ## Casos de uso
 
-![image](https://github.com/user-attachments/assets/ed9341dd-ab65-4f98-81b1-d95c87698aeb)
+<img width="732" height="360" alt="image" src="https://github.com/user-attachments/assets/42225549-9986-4678-8f29-ab0e4fb7d09e" />
 
-![image](https://github.com/user-attachments/assets/cb87d883-87e0-4515-86f2-ce4c4a89aa75)
+<img width="743" height="265" alt="image" src="https://github.com/user-attachments/assets/ed6bdd1f-7141-499b-987e-d2aa6d9c20a2" />
 
-![image](https://github.com/user-attachments/assets/ca55742e-7072-4a45-b8fa-cb40bea3a792)
+<img width="518" height="341" alt="image" src="https://github.com/user-attachments/assets/98234ef7-e384-4fc9-b7c1-b94e1d7271da" />
+
+<img width="748" height="358" alt="image" src="https://github.com/user-attachments/assets/60aa17a4-913c-433f-819c-389734b0db5e" />
 
