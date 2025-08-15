@@ -101,3 +101,57 @@ Diferentemente de soluções semelhantes, o sistema propõe maior acessibilidade
 * RNF4 - Usabilidade
 > A interface do administrador deve ser intuitiva, com menus claros e ações de gerenciamento simplificadas.
 
+# Stack Tecnológica
+O sistema será desenvolvido utilizando uma stack composta por MySQL como sistema de gerenciamento de banco de dados, Express.js como framework de backend, React para a construção da interface de usuário e Node.js como ambiente de execução. Essa combinação permite o uso de JavaScript em todas as camadas da aplicação, exceto no banco de dados, promovendo ainda assim uma arquitetura full-stack coesa, de fácil manutenção e com boa escalabilidade, características essenciais para atender aos requisitos do projeto.
+## Banco de Dados: MySQL
+O MySQL será adotado como sistema de gerenciamento de banco de dados relacional devido à sua maturidade, confiabilidade e ampla adoção no mercado. Ele oferece suporte robusto a transações, integridade referencial e consultas complexas com SQL, o que é vantajoso para a modelagem estruturada dos dados do sistema, como cadastros de empresas, usuários, academias, planos e benefícios. A utilização de um banco relacional favorece a consistência e o controle dos dados, aspectos cruciais para garantir a integridade das operações e facilitar futuras integrações com outros sistemas.
+## Backend: Express.js
+O framework Express.js, executado sobre o Node.js, será utilizado para desenvolver uma API RESTful no backend. Sua estrutura leve e flexível permite a criação eficiente de rotas e middlewares, possibilitando a implementação das regras de negócio e a integração com o frontend. O Express.js foi escolhido por sua ampla adoção na comunidade de desenvolvimento e por suportar de forma robusta a comunicação com bancos de dados relacionais através de ORMs como Sequelize ou bibliotecas de conexão.
+## Frontend: React
+A interface de usuário será implementada com React, uma biblioteca JavaScript voltada para a criação de interfaces componentizadas. O uso do React possibilita o desenvolvimento de uma Single Page Application (SPA), eliminando recarregamentos de página e oferecendo uma experiência de navegação fluida ao usuário. A estrutura baseada em componentes reutilizáveis facilita a manutenção e a escalabilidade do código, sendo ideal para apresentar as funcionalidades do sistema de maneira interativa e responsiva.
+## Ambiente de Execução: Node.js
+O Node.js será o ambiente de execução do backend, permitindo a interpretação de JavaScript no lado do servidor. Essa unificação da linguagem em grande parte da stack simplifica o desenvolvimento e a manutenção, além de aproveitar a alta performance e escalabilidade do Node.js, características que suportam o processamento eficiente das requisições da aplicação.
+
+## Testes Automatizados
+Para garantir a robustez e a qualidade do software, serão implementados testes automatizados utilizando o framework Cypress. Essa ferramenta permitirá a realização de testes end-to-end, abrangendo as principais funcionalidades do sistema, desde a interação na interface de usuário até as operações no backend, assegurando a confiabilidade da aplicação.
+
+# Considerações de Segurança
+## Integração e Comunicação
+A arquitetura do sistema permite uma integração eficiente entre suas camadas. O frontend, construído em React, realizará requisições HTTP à API RESTful desenvolvida com Express.js, que, por sua vez, interage com o banco de dados MySQL para persistência e recuperação de dados. Essa estrutura suporta as principais funcionalidades do sistema, como registro e autenticação de usuários, gerenciamento de empresas e prestadores de serviço, e controle de acesso aos benefícios, assegurando eficiência e segurança em todas as operações.
+
+## Autenticação e Autorização
+A autenticação e autorização de usuários serão implementadas utilizando JSON Web Tokens (JWT). O backend, por meio do Express.js, será responsável pela emissão e validação dos tokens, garantindo que apenas usuários autenticados acessem as funcionalidades protegidas do sistema. Essa abordagem oferece um método seguro e amplamente reconhecido para controle de acesso.
+
+## Protocolos de Comunicação
+A comunicação entre o cliente e o servidor seguirá o protocolo HTTPS, assegurando a criptografia dos dados trafegados e protegendo a integridade e confidencialidade das informações contra possíveis interceptações maliciosas.
+
+# Próximos passos
+## Estruturação do ambiente de desenvolvimento
+Criar o repositório no GitHub e configurar o ambiente com as tecnologias escolhidas: Node.js, Express.js, MySQL e React. Definir a estrutura de pastas do projeto para backend e frontend, e configurar ferramentas essenciais como ESLint, Prettier, Docker e variáveis de ambiente.
+
+## Modelagem de dados e configuração do banco de dados
+Elaborar o modelo relacional do sistema utilizando MySQL, definindo as principais entidades, relacionamentos e restrições de integridade. Criar o script inicial do banco de dados ou utilizar uma ferramenta ORM, como Sequelize, para gerar as tabelas automaticamente.
+
+## Desenvolvimento da API e integração com o banco de dados
+Iniciar o desenvolvimento da API RESTful com Express.js, incluindo rotas iniciais, estrutura de middlewares e conexão com o MySQL. Implementar as primeiras funcionalidades de leitura e escrita no banco, como testes de criação e consulta de usuários e empresas.
+
+## Preparação da interface em React
+Estruturar o projeto React e configurar rotas, layout base e componentes reutilizáveis. Estabelecer padrões visuais e funcionais que serão utilizados ao longo do desenvolvimento do sistema.
+
+# Referências:
+
+* https://www.gympass.com/
+* https://www.peachy.com.br/
+* https://hbr.org/
+* https://endeavor.org.br/
+* https://www.ibge.gov.br/
+* https://www.gov.br/saude/
+* https://dev.mysql.com/doc/
+* https://sequelize.org/
+* https://expressjs.com/
+* https://jwt.io/introduction/
+* https://react.dev/
+* https://mui.com/
+* https://docs.docker.com/
+* https://github.com/goldbergyoni/nodebestpractices
+* https://nvie.com/posts/a-successful-git-branching-model/
