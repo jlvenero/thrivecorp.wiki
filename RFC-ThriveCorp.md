@@ -4,12 +4,13 @@ No cenário atual, empresas têm enfrentado o desafio de promover o bem-estar do
 
 # Introdução
 
-No atual cenário corporativo, a preocupação com o bem-estar dos colaboradores tornou-se um diferencial estratégico para as empresas. O aumento do estresse no trabalho, apontado pela OMS como uma das principais causas de absenteísmo e baixa produtividade, reforça a necessidade de soluções que promovam hábitos saudáveis de forma acessível. Diante desse desafio, este projeto propõe o desenvolvimento de um sistema de benefícios empresariais voltado à saúde, utilizando a arquitetura SaaS para garantir escalabilidade e segurança. A proposta inclui funcionalidades como o cadastro e gerenciamento de academias parceiras, a criação de planos de benefícios personalizados pelas empresas e o controle de acesso a serviços pelos colaboradores. Além de facilitar a conexão entre empresas e academias, a plataforma busca melhorar a qualidade de vida dos funcionários, reduzir custos com saúde corporativa e fortalecer a cultura organizacional.
+No cenário corporativo atual, o capital humano é o principal diferencial competitivo das organizações. Contudo, o crescimento de casos de estresse e burnout (OMS, 2022) evidencia a necessidade urgente de estratégias de Qualidade de Vida no Trabalho (QVT), essenciais para a produtividade e retenção de talentos (LIMONGI-FRANÇA, 2012). Apesar dessa importância, a implementação de tais programas enfrenta barreiras operacionais e burocráticas quando gerida manualmente.
+Nesse contexto, a tecnologia atua como elemento transformador. Segundo Laudon e Laudon (2014), sistemas de informação oferecem a automação e precisão necessárias para otimizar processos gerenciais complexos. Baseado nessa premissa, este trabalho apresenta o ThriveCorp, uma plataforma desenvolvida em arquitetura SaaS (Software as a Service) para intermediar a relação entre empresas e academias. O projeto visa solucionar a fragmentação desses serviços, centralizando a gestão de benefícios e democratizando o acesso à atividade física corporativa de forma escalável, segura e eficiente.
 
 # Descrição do projeto
 
-Este trabalho apresenta o desenvolvimento de uma plataforma digital no modelo SaaS, voltada à gestão de benefícios corporativos relacionados à saúde e bem-estar dos colaboradores. A solução busca conectar empresas e academias em um ambiente virtual intuitivo e seguro, permitindo que o administrador da empresa gerencie os benefícios oferecidos aos colaboradores, com foco na saúde física e qualidade de vida. A plataforma visa facilitar o relacionamento entre empresas e academias, viabilizando o acesso a serviços com condições vantajosas.
-Diferentemente de soluções semelhantes, o sistema propõe maior acessibilidade e flexibilidade para empresas de pequeno e médio porte, possibilitando a implementação de programas de saúde corporativa de maneira simples, escalável e com custos reduzidos. A proposta busca atender uma demanda crescente por soluções que promovam o bem-estar no ambiente de trabalho, sem comprometer a viabilidade operacional das empresas.
+Neste trabalho é apresentado o desenvolvimento de uma plataforma digital no modelo SaaS, voltada à gestão de benefícios corporativos relacionados à saúde e bem-estar dos colaboradores. A solução busca conectar empresas e academias em um ambiente virtual intuitivo e seguro, permitindo que o administrador da empresa gerencie seus colaboradores, com foco na saúde física e qualidade de vida. A plataforma visa facilitar o relacionamento entre empresas e academias, viabilizando o acesso a serviços com condições vantajosas.
+A plataforma propõe maior acessibilidade e flexibilidade para empresas de pequeno e médio porte, possibilitando a implementação de programas de saúde corporativa de maneira simples, escalável e com custos reduzidos. A proposta busca atender uma demanda crescente por soluções que promovam o bem-estar no ambiente de trabalho, sem comprometer a viabilidade operacional das empresas.
 
 ## Escopo do projeto (funcionalidades incluídas na versão inicial):
 * Cadastro de empresas e academias.
@@ -37,7 +38,7 @@ Diferentemente de soluções semelhantes, o sistema propõe maior acessibilidade
 * RF1 - Fazer Login
 > O prestador de serviço deve conseguir se cadastrar na plataforma.
 * RF2 - Cadastrar academias
-> O prestador, depois de logado deve conseguir cadastrar serviços de academias.
+> O prestador deve conseguir cadastrar serviços de academias.
 * RF3 - Gerenciar Serviços e Planos
 > O prestador deve poder cadastrar, editar e remover planos de bem-estar oferecidos.
 * RF4 - Gerenciar Inscrições de Colaboradores
@@ -111,9 +112,6 @@ O framework Express.js, executado sobre o Node.js, será utilizado para desenvol
 A interface de usuário será implementada com React, uma biblioteca JavaScript voltada para a criação de interfaces componentizadas. O uso do React possibilita o desenvolvimento de uma Single Page Application (SPA), eliminando recarregamentos de página e oferecendo uma experiência de navegação fluida ao usuário. A estrutura baseada em componentes reutilizáveis facilita a manutenção e a escalabilidade do código, sendo ideal para apresentar as funcionalidades do sistema de maneira interativa e responsiva.
 ## Ambiente de Execução: Node.js
 O Node.js será o ambiente de execução do backend, permitindo a interpretação de JavaScript no lado do servidor. Essa unificação da linguagem em grande parte da stack simplifica o desenvolvimento e a manutenção, além de aproveitar a alta performance e escalabilidade do Node.js, características que suportam o processamento eficiente das requisições da aplicação.
-
-## Testes Automatizados
-Para garantir a robustez e a qualidade do software, serão implementados testes automatizados utilizando o framework Cypress. Essa ferramenta permitirá a realização de testes end-to-end, abrangendo as principais funcionalidades do sistema, desde a interação na interface de usuário até as operações no backend, assegurando a confiabilidade da aplicação.
 
 # Considerações de Segurança
 ## Integração e Comunicação
